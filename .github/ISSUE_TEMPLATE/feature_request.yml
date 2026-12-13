@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or hardware compatibility enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What limitation or workflow does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the expected behavior while keeping BlindCam offline-only and minimal.
+    validations:
+      required: true
