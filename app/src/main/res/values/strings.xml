@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BlindCam</string>
+    <string name="notification_channel_name">BlindCam Recording Service</string>
+    <string name="notification_channel_desc">Shows active background video recording status</string>
+    <string name="notification_title">BlindCam is active</string>
+    <string name="notification_text_recording">Recording video silently - Tap to manage</string>
+    <string name="notification_text_idle">BlindCam ready</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
